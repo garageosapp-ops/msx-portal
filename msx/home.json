@@ -1,0 +1,62 @@
+{
+    "type": "pages",
+    "headline": "الرئيسية",
+    "cache": false,
+    "pages": [
+        {
+            "items": [
+                {
+                    "layout": "0,0,8,3",
+                    "color": "msx-glass",
+                    "alignment": "right",
+                    "headline": "أهلاً بك في بوابة التعلّم والكراج",
+                    "text": [
+                        "هذه نسخة تجريبية أولية تعمل على تلفاز LG وعلى متصفح الكمبيوتر من نفس الملفات.{br}{br}",
+                        "{ico:msx-white:school} {txt:msx-white:التعلّم}: دورات ومقاطع تعليمية مع استكمال المشاهدة من حيث توقفت.{br}",
+                        "{ico:msx-white:directions-car} {txt:msx-white:الكراج والسيارات}: شروحات الكهرباء والحساسات وعارض مخططات.{br}",
+                        "{ico:msx-white:speed} {txt:msx-white:اختبار التلفاز}: قياس الأداء وأزرار الريموت والخط العربي."
+                    ]
+                },
+                {
+                    "layout": "8,0,4,3",
+                    "color": "msx-glass",
+                    "alignment": "center",
+                    "icon": "msx-white-soft:access-time",
+                    "iconSize": "large",
+                    "headline": "{now:time:hh:mm:ss}",
+                    "text": "{now:date:D, M d, yyyy}",
+                    "live": {
+                        "type": "lifetime",
+                        "duration": 315360000000,
+                        "headline": "{now:time:hh:mm:ss}",
+                        "text": "{now:date:D, M d, yyyy}"
+                    }
+                },
+                {
+                    "layout": "0,3,6,3",
+                    "color": "msx-glass",
+                    "alignment": "right",
+                    "headline": "اختبار النص العربي",
+                    "text": [
+                        "مرحباً! هل يظهر هذا النص من اليمين إلى اليسار بشكل صحيح؟{br}",
+                        "الأرقام: ١٢٣٤٥٦٧٨٩٠ 1234567890{br}",
+                        "الرموز: (قوس) - شرطة ، فاصلة . نقطة{br}",
+                        "Mixed: العربية English ١٢٣ abc"
+                    ]
+                },
+                {
+                    "layout": "6,3,6,3",
+                    "color": "msx-glass",
+                    "alignment": "right",
+                    "headline": "اختبار أزرار الريموت",
+                    "text": [
+                        "افتح قسم {txt:msx-white:اختبار التلفاز} من القائمة ثم جرّب:{br}",
+                        "{ico:msx-red:stop} الزر {txt:msx-red:الأحمر}: إعادة تحميل الصفحة.{br}",
+                        "{ico:msx-green:stop} الزر {txt:msx-green:الأخضر}: رسالة نجاح.{br}",
+                        "{ico:msx-yellow:stop} الزر {txt:msx-yellow:الأصفر}: رسالة معلومات."
+                    ]
+                }
+            ]
+        }
+    ]
+}

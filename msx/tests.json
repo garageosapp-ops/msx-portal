@@ -1,0 +1,84 @@
+{
+    "type": "pages",
+    "headline": "اختبار التلفاز",
+    "cache": false,
+    "pages": [
+        {
+            "items": [
+                {
+                    "type": "default",
+                    "layout": "0,0,12,1",
+                    "label": "اختبارات الأداء الرسمية (Benchmark)",
+                    "alignment": "center",
+                    "key": "yellow",
+                    "action": "info:الزر الأصفر يعمل",
+                    "color": "msx-glass"
+                },
+                {
+                    "type": "button",
+                    "layout": "0,1,4,2",
+                    "icon": "videocam",
+                    "label": "Renderer",
+                    "action": "video:plugin:https://msx.benzac.de/plugins/renderer.html?animate=2&transform=2",
+                    "playerLabel": "Renderer - CSS / 3D",
+                    "properties": {
+                        "control:dim": "false",
+                        "trigger:back": "player:stop"
+                    }
+                },
+                {
+                    "type": "button",
+                    "layout": "4,1,4,2",
+                    "icon": "palette",
+                    "label": "Drawing",
+                    "action": "video:plugin:https://msx.benzac.de/plugins/drawing.html",
+                    "playerLabel": "Drawing",
+                    "properties": {
+                        "control:dim": "false",
+                        "trigger:back": "player:stop"
+                    }
+                },
+                {
+                    "type": "button",
+                    "layout": "8,1,4,2",
+                    "icon": "bubble-chart",
+                    "label": "Particles",
+                    "action": "video:plugin:https://msx.benzac.de/plugins/particles.html?type=space",
+                    "playerLabel": "Particles - Space",
+                    "properties": {
+                        "control:dim": "false",
+                        "trigger:back": "player:stop"
+                    }
+                },
+                {
+                    "layout": "0,3,6,3",
+                    "color": "msx-glass",
+                    "alignment": "right",
+                    "headline": "أزرار الريموت الملوّنة",
+                    "text": [
+                        "اضغط الأزرار وأنت في هذه الصفحة:{br}",
+                        "{ico:msx-red:stop} {txt:msx-red:أحمر} = إعادة تحميل الصفحة{br}",
+                        "{ico:msx-green:stop} {txt:msx-green:أخضر} = رسالة نجاح{br}",
+                        "{ico:msx-yellow:stop} {txt:msx-yellow:أصفر} = رسالة معلومات"
+                    ],
+                    "key": "red",
+                    "action": "reload:content"
+                },
+                {
+                    "layout": "6,3,6,3",
+                    "color": "msx-glass",
+                    "alignment": "right",
+                    "headline": "اختبار النص العربي والاتجاه",
+                    "text": [
+                        "النص محاذى لليمين (alignment: right).{br}",
+                        "هل تتصل الحروف العربية بشكل صحيح؟ مثال: لا لأ لإ{br}",
+                        "أرقام عربية ١٢٣٤٥ وهندية 1234{br}",
+                        "جملة طويلة نسبياً لاختبار التفاف النص على الشاشة الكبيرة بدون قص."
+                    ],
+                    "key": "green",
+                    "action": "success:الزر الأخضر يعمل بنجاح"
+                }
+            ]
+        }
+    ]
+}

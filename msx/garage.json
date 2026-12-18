@@ -1,0 +1,73 @@
+{
+    "type": "list",
+    "headline": "الكراج والسيارات",
+    "cache": false,
+    "template": {
+        "type": "separate",
+        "layout": "0,0,3,3",
+        "color": "black",
+        "imageFiller": "cover",
+        "alignment": "right",
+        "progress": -1,
+        "live": {
+            "type": "playback",
+            "source": "key",
+            "titleFooter": "",
+            "running": {
+                "titleFooter": "{progress:time:hh:mm:ss}"
+            },
+            "action": "player:show"
+        }
+    },
+    "items": [
+        {
+            "title": "أساسيات كهرباء السيارات",
+            "titleFooter": "EricTheCarGuy",
+            "playerLabel": "أساسيات كهرباء السيارات",
+            "image": "https://img.youtube.com/vi/hAjM9Gk63M4/hqdefault.jpg",
+            "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=hAjM9Gk63M4",
+            "properties": {
+                "resume:key": "garage_electrical_basics"
+            }
+        },
+        {
+            "title": "كيف يعمل الدينمو (Alternator)",
+            "titleFooter": "The Engineering Mindset",
+            "playerLabel": "كيف يعمل الدينمو (Alternator)",
+            "image": "https://img.youtube.com/vi/jdSKlg80DjU/hqdefault.jpg",
+            "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=jdSKlg80DjU",
+            "properties": {
+                "resume:key": "garage_alternator"
+            }
+        },
+        {
+            "title": "شرح جميع حساسات المحرك",
+            "titleFooter": "driving 4 answers",
+            "playerLabel": "شرح جميع حساسات المحرك",
+            "image": "https://img.youtube.com/vi/dK4mb1yS0dY/hqdefault.jpg",
+            "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=dK4mb1yS0dY",
+            "properties": {
+                "resume:key": "garage_engine_sensors"
+            }
+        },
+        {
+            "title": "شرح OBD2 وشبكة CAN بالعربية",
+            "titleFooter": "مهندس ورشه",
+            "playerLabel": "شرح OBD2 وشبكة CAN بالعربية",
+            "image": "https://img.youtube.com/vi/4r10Sd_bB6A/hqdefault.jpg",
+            "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=4r10Sd_bB6A",
+            "properties": {
+                "resume:key": "garage_obd2_can_ar"
+            }
+        },
+        {
+            "type": "separate",
+            "title": "عارض المخططات",
+            "titleFooter": "مخطط تجريبي لدائرة الشحن",
+            "image": "https://garageosapp-ops.github.io/msx-portal/img/diagram.png",
+            "imageFiller": "width-center",
+            "color": "msx-black-soft",
+            "action": "image:context"
+        }
+    ]
+}

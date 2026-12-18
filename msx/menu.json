@@ -1,0 +1,32 @@
+{
+    "name": "بوابة التعلّم والكراج",
+    "version": "0.1.0",
+    "headline": "بوابة التعلّم والكراج",
+    "extension": "{ico:msx-white:event} {now:date:D, M d, yyyy}{tb}{ico:msx-white:access-time} {now:time:hh:mm:ss}",
+    "cache": false,
+    "menu": [
+        {
+            "icon": "home",
+            "label": "الرئيسية",
+            "data": "https://garageosapp-ops.github.io/msx-portal/msx/home.json"
+        },
+        {
+            "icon": "school",
+            "label": "التعلّم",
+            "data": "https://garageosapp-ops.github.io/msx-portal/msx/learning.json"
+        },
+        {
+            "icon": "directions-car",
+            "label": "الكراج والسيارات",
+            "data": "https://garageosapp-ops.github.io/msx-portal/msx/garage.json"
+        },
+        {
+            "type": "separator"
+        },
+        {
+            "icon": "speed",
+            "label": "اختبار التلفاز",
+            "data": "https://garageosapp-ops.github.io/msx-portal/msx/tests.json"
+        }
+    ]
+}
