@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>بوابة التعلّم والكراج - Media Station X</title>
-<meta name="description" content="بوابة تجريبية لتطبيق Media Station X على تلفاز LG والكمبيوتر">
+<title>بوابة التلفاز - Media Station X</title>
+<meta name="description" content="بوابة لتطبيق Media Station X على تلفاز LG والكمبيوتر">
 <style>
-  :root { --bg:#0d1117; --card:#161b22; --line:#30363d; --text:#e6edf3; --muted:#9da7b3; --accent:#3b82f6; --accent2:#22c55e; }
+  :root { --bg:#0d1117; --card:#161b22; --line:#30363d; --text:#e6edf3; --muted:#9da7b3; --accent:#3b82f6; }
   * { box-sizing: border-box; }
   body { margin:0; font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif; background: radial-gradient(1200px 600px at 80% -10%, #1b2a4a 0%, var(--bg) 60%); color: var(--text); line-height: 1.8; }
   main { max-width: 920px; margin: 0 auto; padding: 40px 20px 60px; }
@@ -28,8 +28,8 @@
 </head>
 <body>
 <main>
-  <h1>بوابة التعلّم والكراج</h1>
-  <p class="muted">بوابة تجريبية أولية لتطبيق <span dir="ltr">Media Station X</span> — ملف واحد يخدم تلفاز LG ومتصفح الكمبيوتر.</p>
+  <h1>بوابة التلفاز</h1>
+  <p class="muted">بوابة لتطبيق <span dir="ltr">Media Station X</span> — ملف واحد يخدم تلفاز LG ومتصفح الكمبيوتر.</p>
 
   <div class="card">
     <h2>فتح البوابة على الكمبيوتر</h2>
@@ -41,23 +41,21 @@
     <h2>تشغيل البوابة على تلفاز LG</h2>
     <ol>
       <li>افتح تطبيق <span dir="ltr">Media Station X</span> على التلفاز، ثم ادخل: <b>الإعدادات (Settings) ← Start Parameter ← Setup</b>.</li>
-      <li>اكتب هذا العنوان كما هو (حروف صغيرة):<br><code>garageosapp-ops.github.io/msx-portal</code><br>وفعّل <b>القفل (Security Lock)</b> لأن الاستضافة عبر <span dir="ltr">HTTPS</span>.</li>
-      <li>بعد ظهور اسم البوابة «بوابة التعلّم والكراج» اختر الإعداد / التأكيد، وستفتح البوابة تلقائياً في كل مرة تشغّل التطبيق.</li>
+      <li>اكتب هذا العنوان كما هو (حروف صغيرة، بدون شرطة):<br><code>garageosapp-ops.github.io</code><br>وفعّل <b>القفل (Security Lock)</b> لأن الاستضافة عبر <span dir="ltr">HTTPS</span>.</li>
+      <li>بعد التأكيد ستفتح البوابة تلقائياً في كل مرة تشغّل التطبيق.</li>
     </ol>
-    <p class="muted">ملاحظة: التطبيق يقرأ ملف البداية من <code>https://garageosapp-ops.github.io/msx-portal/msx/start.json</code> تلقائياً.</p>
   </div>
 
   <div class="card">
     <h2>أقسام البوابة</h2>
     <div class="grid">
-      <div class="tile"><b>الرئيسية</b><span class="muted">ترحيب، ساعة وتاريخ مباشران، اختبار النص العربي.</span></div>
-      <div class="tile"><b>التعلّم</b><span class="muted">مقاطع تعليمية مع استكمال المشاهدة من حيث توقفت.</span></div>
-      <div class="tile"><b>الكراج والسيارات</b><span class="muted">شروحات الكهرباء والحساسات، وعارض مخططات.</span></div>
-      <div class="tile"><b>اختبار التلفاز</b><span class="muted">اختبارات الأداء، أزرار الريموت الملوّنة، والخط العربي.</span></div>
+      <div class="tile"><b>الرئيسية</b><span class="muted">ساعة وتاريخ مباشران واختبار النص العربي.</span></div>
+      <div class="tile"><b>يوتيوب</b><span class="muted">مشغّل يوتيوب مخصّص بترجمة عربية تلقائية + فتح يوتيوب الكامل في المتصفح.</span></div>
+      <div class="tile"><b>اختبار التلفاز</b><span class="muted">اختبارات الأداء وأزرار الريموت الملوّنة والخط العربي.</span></div>
     </div>
   </div>
 
-  <footer>نسخة تجريبية 0.1.0 — مبنية على واجهة <span dir="ltr">Media Station X</span> الرسمية.</footer>
+  <footer>النسخة 0.2.0 — مبنية على واجهة <span dir="ltr">Media Station X</span> الرسمية.</footer>
 </main>
 </body>
 </html>

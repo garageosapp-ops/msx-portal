@@ -1,5 +1,5 @@
 {
-    "name": "بوابة التعلّم والكراج",
-    "version": "0.1.0",
+    "name": "بوابة التلفاز — MSX",
+    "version": "0.2.0",
     "parameter": "menu:https://garageosapp-ops.github.io/msx-portal/msx/menu.json"
 }

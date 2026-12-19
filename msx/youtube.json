@@ -1,0 +1,65 @@
+{
+    "type": "pages",
+    "headline": "يوتيوب",
+    "cache": false,
+    "pages": [
+        {
+            "items": [
+                {
+                    "type": "button",
+                    "layout": "0,0,6,2",
+                    "icon": "open-in-browser",
+                    "color": "msx-glass",
+                    "alignment": "right",
+                    "label": "فتح يوتيوب الكامل (لتسجيل حسابك)",
+                    "action": "link:window:https://www.youtube.com"
+                },
+                {
+                    "type": "button",
+                    "layout": "6,0,6,2",
+                    "icon": "tv",
+                    "color": "msx-glass",
+                    "alignment": "right",
+                    "label": "فتح يوتيوب بواجهة التلفاز (YouTube TV)",
+                    "action": "link:window:https://www.youtube.com/tv"
+                },
+                {
+                    "type": "button",
+                    "layout": "0,2,6,2",
+                    "icon": "subtitles",
+                    "color": "msx-glass",
+                    "alignment": "right",
+                    "label": "تجربة الترجمة العربية التلقائية 1 (Kurzgesagt)",
+                    "playerLabel": "يوتيوب — تجربة الترجمة العربية التلقائية",
+                    "action": "video:plugin:https://garageosapp-ops.github.io/msx-portal/plugins/youtube-ar.html?id=JQVmkDUkZT4",
+                    "properties": {
+                        "trigger:back": "player:stop"
+                    }
+                },
+                {
+                    "type": "button",
+                    "layout": "6,2,6,2",
+                    "icon": "subtitles",
+                    "color": "msx-glass",
+                    "alignment": "right",
+                    "label": "تجربة الترجمة العربية التلقائية 2 (YouTube Test)",
+                    "playerLabel": "يوتيوب — تجربة المشغّل المخصص",
+                    "action": "video:plugin:https://garageosapp-ops.github.io/msx-portal/plugins/youtube-ar.html?id=M7lc1UVf-VE",
+                    "properties": {
+                        "trigger:back": "player:stop"
+                    }
+                },
+                {
+                    "layout": "0,4,12,2",
+                    "color": "msx-glass",
+                    "alignment": "right",
+                    "headline": "ملاحظة حول تسجيل الحساب والترجمة التلقائية",
+                    "text": [
+                        "1. تسجيل حساب جوجل/يوتيوب محظور داخل الإطارات المضمّنة بأمر من جوجل، لذلك استخدم زر {txt:msx-white:فتح يوتيوب الكامل} في الأعلى أو تطبيق يوتيوب الرسمي على تلفاز LG.{br}",
+                        "2. مشغّل البوابة المخصّص يفعل الترجمة العربية تلقائياً لأي فيديو يحتوي على مسار ترجمة عربي. أما الترجمة الفورية التلقائية لفيديو إنجليزي فقط فواجهة يوتيوب المضمّنة لا تسمح بإجبارها تلقائياً."
+                    ]
+                }
+            ]
+        }
+    ]
+}
